@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WeightTracker</string>
+    <string name="enter_weight">Enter Weight</string>
+    <string name="save_weight">Save Weight</string>
+</resources>
